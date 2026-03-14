@@ -1,0 +1,51 @@
+/* Asosiy sozlamalar */
+body {
+    font-family: 'Georgia', serif; 
+    margin: 0;
+    text-align: center;
+    background-color: #f0f8ff; 
+    color: #333;
+}
+
+.nature-header {
+    background-color: #add8e6; 
+    padding: 40px 20px;
+    border-bottom: 2px solid #87ceeb; 
+    color: #2f4f4f; 
+}
+
+.nature-header h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.nature-header p {
+    font-size: 1.2em;
+}
+
+
+.image-container {
+    padding: 50px 20px;
+    background-color: #ffffff;
+}
+
+.image-container img {
+    max-width: 100%; 
+    height: auto;
+    border-radius: 15px; 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);    
+     border: 5px solid #a2d9ab; 
+}
+
+/* Pastki qism */
+.nature-quote {
+    padding: 40px 20px;
+    font-style: italic;
+    color: #4682b4; 
+    background-color: #e0f2f7; 
+    border-top: 2px solid #b0e0e6;
+}
+
+.nature-quote p {
+    font-size: 1.1em;
+}
